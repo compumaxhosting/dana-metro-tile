@@ -1,5 +1,5 @@
 import { servicePageServices } from "../../data/servicePageServices";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 const ServicePageServices = () => {
   return (
     <section className="bg-theme-cream py-24">

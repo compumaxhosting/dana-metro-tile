@@ -36,7 +36,7 @@ export default function ContactPageForm() {
             <div className="mt-5 border-t border-white/20">
               {/* Phone */}
               <div className="flex gap-6 py-6 border-b border-white/20">
-                <Phone
+                <Phone aria-hidden="true"
                   size={20}
                   className="text-premium-beige mt-1 flex-shrink-0"
                 />
@@ -54,7 +54,7 @@ export default function ContactPageForm() {
 
               {/* Email */}
               <div className="flex gap-6 py-6 border-b border-white/20">
-                <Mail
+                <Mail aria-hidden="true"
                   size={20}
                   className="text-premium-beige mt-1 flex-shrink-0"
                 />
@@ -72,7 +72,7 @@ export default function ContactPageForm() {
 
               {/* Studio */}
               <div className="flex gap-6 py-6">
-                <MapPin
+                <MapPin aria-hidden="true"
                   size={20}
                   className="text-premium-beige mt-1 flex-shrink-0"
                 />
@@ -96,7 +96,7 @@ export default function ContactPageForm() {
               Request a Consultation
             </h3>
 
-            <form action="/api/contact" method="post" className="space-y-8 font-sans">
+            <form action="/api/contact" method="post" target="_self" className="space-y-8 font-sans">
               <div>
                 <label className="block text-[11px] uppercase tracking-[4px] text-premium-black/70 mb-3">
                   Name
@@ -166,7 +166,7 @@ export default function ContactPageForm() {
                 className="flex h-12 items-center justify-center m-auto gap-4 bg-premium-black px-9 uppercase tracking-[0.3em] text-xs text-white transition hover:bg-caramel font-sans"
               >
                 Send Inquiry
-                <ArrowUpRight size={18} />
+                <ArrowUpRight aria-hidden="true" size={18} />
               </button>
             </form>
           </div>

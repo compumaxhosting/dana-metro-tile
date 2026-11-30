@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 
 const Footer = () => {
@@ -82,23 +82,26 @@ const Footer = () => {
           <div className="flex items-center gap-4">
             <a
               href="https://www.instagram.com/tiles.stones.masonry.nj/"
+              aria-label="Instagram"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white transition-transform hover:scale-110"
             >
-              <FaInstagram />
+              <FaInstagram aria-hidden="true" />
             </a>
 
             <a
               href="https://www.facebook.com/profile.php?id=61594003410457"
+              aria-label="Facebook"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-[#1877F2] text-white transition-transform hover:scale-110"
             >
-              <FaFacebookF />
+              <FaFacebookF aria-hidden="true" />
             </a>
 
             <a
               href="https://www.tiktok.com"
+              aria-label="TikTok"
               className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110"
             >
-              <FaTiktok />
+              <FaTiktok aria-hidden="true" />
             </a>
           </div>
         </div>

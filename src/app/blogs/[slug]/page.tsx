@@ -1,7 +1,7 @@
 import { blogs } from "@/data/blogs";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 
 // LAYOUT COMPONENTS
 import Header from "@/components/layout/Header";

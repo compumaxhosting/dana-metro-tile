@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
@@ -42,7 +42,7 @@ export default function NotFound() {
             className="inline-flex h-14 items-center justify-center bg-premium-beige px-10 lg:px-12 font-sans text-[12px] uppercase tracking-[4px] text-premium-black transition-all duration-300 hover:bg-[#B88446] hover:-translate-y-[1px]"
           >
             Return Home
-            <span className="ml-3 text-base"><ArrowUpRight /></span>
+            <span className="ml-3 text-base"><ArrowUpRight aria-hidden="true" /></span>
           </Link>
         </div>
       </motion.div>

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
 
 const Hero = () => {
@@ -47,7 +47,7 @@ const Hero = () => {
 <div className="mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:gap-5">
   <Link href="/gallery" className="flex h-12 items-center justify-center gap-4 bg-caramel px-9 uppercase tracking-[0.3em] text-xs text-white transition hover:bg-[#9f6a25] font-sans">
     View The Gallery
-    <ArrowUpRight size={18} />
+    <ArrowUpRight aria-hidden="true" size={18} />
   </Link>
 
   <Link href="/contact" className="flex h-12 items-center justify-center border border-white/40 px-9 uppercase tracking-[0.3em] text-xs text-white transition hover:border-white font-sans">

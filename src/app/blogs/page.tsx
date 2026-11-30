@@ -1,5 +1,5 @@
 import { blogs } from "@/data/blogs";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -64,7 +64,7 @@ export default function AllBlogsPage() {
                     className="group/btn inline-flex items-center gap-3 border-b border-[#C38A38] pb-2 text-xs uppercase tracking-[0.35em] text-premium-black font-sans w-fit"
                   >
                     Read The Note
-                    <ArrowUpRight
+                    <ArrowUpRight aria-hidden="true"
                       size={15}
                       className="transition group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"
                     />

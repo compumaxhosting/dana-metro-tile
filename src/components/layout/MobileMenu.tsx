@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronDown, Phone } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { usePathname } from "next/navigation";
 import React, { useEffect, useState } from "react";
 
@@ -206,7 +206,7 @@ export default function MobileMenu({
                 href="tel:5512067097"
                 className="w-fit mx-auto mt-12 inline-flex items-center gap-3 bg-caramel text-white font-sans tracking-wide hover:bg-theme-cream hover:text-premium-black px-6 py-3 transition-colors duration-300"
               >
-                <Phone className="h-4 w-4" />
+                <Phone aria-hidden="true" className="h-4 w-4" />
                 (551) 206-7097
               </a>
 

@@ -15,7 +15,7 @@ export default function MobileContactEasy() {
         aria-label="Call Us"
         className="flex h-12 w-12 items-center justify-center rounded-full border border-theme-cream bg-red-600 text-theme-cream shadow-lg transition-transform active:scale-95"
       >
-        <Phone className="h-5 w-5 text-theme-cream" />
+        <Phone aria-hidden="true" className="h-5 w-5 text-theme-cream" />
       </a>
 
       {/* WhatsApp Chat Redirect */}
@@ -26,7 +26,7 @@ export default function MobileContactEasy() {
         aria-label="WhatsApp Chat"
         className="flex h-12 w-12 items-center justify-center rounded-full border border-theme-cream bg-green-600 text-theme-cream shadow-lg transition-transform active:scale-95"
       >
-        <FontAwesomeIcon icon={faWhatsapp} className="h-8 w-auto"/>
+        <FontAwesomeIcon aria-hidden="true" icon={faWhatsapp} className="h-8 w-auto"/>
       </a>
 
       {/* Email Redirect */}
@@ -35,7 +35,7 @@ export default function MobileContactEasy() {
         aria-label="Send Email"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-800 border border-theme-cream text-theme-cream shadow-lg transition-transform active:scale-95"
       >
-        <Mail className="h-5 w-5 text-theme-cream" />
+        <Mail aria-hidden="true" className="h-5 w-5 text-theme-cream" />
       </a>
     </div>
   );

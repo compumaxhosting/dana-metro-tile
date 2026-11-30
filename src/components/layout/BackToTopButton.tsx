@@ -40,7 +40,7 @@ export default function BackToTopButton() {
           aria-label="Back to top"
           className="fixed bottom-6 left-6 md:left-auto md:right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full border border-theme-cream bg-caramel text-theme-cream shadow-lg transition-colors hover:bg-caramel active:scale-95"
         >
-          <ArrowUp className="h-5 w-5 text-theme-cream" />
+          <ArrowUp aria-hidden="true" className="h-5 w-5 text-theme-cream" />
         </motion.button>
       )}
     </AnimatePresence>

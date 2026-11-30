@@ -51,7 +51,7 @@ export default function Testimonial() {
             >
               {/* Quote Icon */}
 
-              <Quote
+              <Quote aria-hidden="true"
                 className="absolute right-8 top-8 text-caramel"
                 size={28}
                 strokeWidth={1.6}

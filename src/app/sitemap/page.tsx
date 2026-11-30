@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import {
   ArrowUpRight,
   BookOpen,
@@ -100,7 +100,7 @@ export default function SitemapPage() {
                   >
                     <Icon className="h-5 w-5 text-caramel" strokeWidth={1.5} />
                     <div className="absolute right-7 top-7 flex h-9 w-9 items-center justify-center rounded-full border border-premium-black/15 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:border-premium-beige group-hover:text-premium-beige">
-                      <ArrowUpRight className="h-4 w-4" />
+                      <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
                     </div>
                     <h3 className="mt-12 font-cormorant text-3xl transition-colors group-hover:text-theme-cream">
                       {page.title}
@@ -143,10 +143,10 @@ export default function SitemapPage() {
                             className="group flex items-center justify-between py-4 font-sans text-[13px] text-premium-black/70 transition-colors hover:text-caramel"
                           >
                             <span className="flex items-center gap-3">
-                              <MapPin className="h-3.5 w-3.5 text-caramel" strokeWidth={1.5} />
+                              <MapPin aria-hidden="true" className="h-3.5 w-3.5 text-caramel" strokeWidth={1.5} />
                               {area.name}
                             </span>
-                            <ArrowUpRight className="h-4 w-4 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
+                            <ArrowUpRight aria-hidden="true" className="h-4 w-4 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
                           </Link>
                         </li>
                       ))}
@@ -187,7 +187,7 @@ export default function SitemapPage() {
                         {blog.category}
                       </p>
                     </div>
-                    <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                    <ArrowUpRight aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                   </Link>
                 ))}
               </div>

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
 
 const projects = [
@@ -61,7 +61,7 @@ export default function PortfolioHome() {
           <Link href="/gallery" className="group flex w-fit items-center gap-3 border-b border-premium-black pb-2 text-xs uppercase tracking-[0.35em] text-caramel font-sans">
             See Full Gallery
 
-            <ArrowUpRight
+            <ArrowUpRight aria-hidden="true"
               size={16}
               className="transition group-hover:-translate-y-1 group-hover:translate-x-1"
             />

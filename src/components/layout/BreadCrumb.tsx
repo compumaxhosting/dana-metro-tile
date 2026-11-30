@@ -45,7 +45,7 @@ export default function BreadCrumb({
       className="w-full sm:w-auto sm:min-w-[300px] bg-caramel hover:bg-premium-black text-theme-cream transition text-white uppercase tracking-[3px] md:tracking-[4px] text-[10px] md:text-[12px] font-sans px-6 md:px-10 py-4 flex items-center justify-center gap-3"
     >
       {primaryButton.text}
-      <span className="text-base"><ArrowUpRight /></span>
+      <span className="text-base"><ArrowUpRight aria-hidden="true" /></span>
     </a>
   )}
 

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import * as Icons from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import MobileMenu from "./MobileMenu";
@@ -196,7 +196,7 @@ export default function Header() {
                 href="tel:5512067097"
                 className="btn btn-rounded-full border border-premium-black bg-transparent text-black font-sans tracking-[2px] hover:border-premium-beige hover:bg-[color:var(--theme-cream)] hover:text-premium-black"
               >
-                <Icons.Phone className="h-4 w-4" />
+                <Icons.Phone aria-hidden="true" className="h-4 w-4" />
                 (551) 206-7097
               </a>
             </div>

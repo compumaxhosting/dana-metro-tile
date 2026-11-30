@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
 
 const services = [
@@ -84,7 +84,7 @@ const Disciplines = () => {
           <Link href="/services" className="group inline-flex items-center gap-3 border-b border-premium-beige/80 pb-2 text-[13px] uppercase tracking-[0.35em] text-premium-beige font-sans transition-all hover:gap-5">
             Explore All Services
 
-            <ArrowUpRight
+            <ArrowUpRight aria-hidden="true"
               size={15}
               className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
             />
