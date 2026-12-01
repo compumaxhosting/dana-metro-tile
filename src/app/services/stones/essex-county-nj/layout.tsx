@@ -95,7 +95,7 @@ export default function StoneInstallationEssexCountyNjLayout({
         "name": "Metro Group Construction Tiles & Stones NJ",
         "url": "https://www.metrogroupconstruction.com/",
         "telephone": "+1-551-206-7097",
-        "email": "info@tilesandstonesnj.com",
+        "email": "info@metrogroupconstruction.com ",
         "description": "Metro Group Construction Tiles & Stones NJ provides tile, natural stone and masonry services for residential and commercial projects throughout Essex County, New Jersey.",
         "areaServed": [
           {

@@ -22,11 +22,11 @@ const Topbar = () => {
           </a>
           <div className="hidden lg:flex items-center gap-8 py-2">
             <a
-              href="mailto:info@tilesandstonesnj.com"
+              href="mailto:info@metrogroupconstruction.com "
               className="flex items-center gap-2 text-[12px] uppercase tracking-[0.25em] text-theme-cream transition-colors hover:text-theme-cream font-sans"
             >
               <FiMail aria-hidden="true" size={12} />
-              <span>info@tilesandstonesnj.com</span>
+              <span>info@metrogroupconstruction.com </span>
             </a>
           </div>
 

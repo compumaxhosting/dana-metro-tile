@@ -167,7 +167,7 @@ export const ceramicFloorTileInstallationMorrisCountyNj = `
 <p>Choosing the right tile installer is just as important as choosing the right flooring. Tiles &amp; Stones NJ provides residential and commercial tile installation, repair, and remodeling services throughout Morris County, NJ.</p>
 <p>From ceramic and porcelain floor tiles to large-format installations, kitchen renovations, bathroom tile work, and grout finishing, the team focuses on careful preparation, accurate layouts, precise cuts, and clean finishing.</p>
 <p>Whether you're upgrading a home in Morristown, Parsippany, Denville, Randolph, or another Morris County community, Tiles &amp; Stones NJ can help you plan a flooring project that suits your space and preferences.</p>
-<p>Visit the <a href="https://www.metrogroupconstruction.com/services/tiles/morris-county-nj" class="text-caramel hover:underline">Morris County tile installation services page</a> to learn more. Contact Tiles &amp; Stones NJ at <a href="tel:+15512067097" class="text-caramel hover:underline">551-206-7097</a> or email <a href="mailto:info@tilesandstonesnj.com" class="text-caramel hover:underline">info@tilesandstonesnj.com</a> to discuss your project and request a consultation or quote.</p>
+<p>Visit the <a href="https://www.metrogroupconstruction.com/services/tiles/morris-county-nj" class="text-caramel hover:underline">Morris County tile installation services page</a> to learn more. Contact Tiles &amp; Stones NJ at <a href="tel:+15512067097" class="text-caramel hover:underline">551-206-7097</a> or email <a href="mailto:info@metrogroupconstruction.com " class="text-caramel hover:underline">info@metrogroupconstruction.com </a> to discuss your project and request a consultation or quote.</p>
 
 <h2 id="conclusion">Conclusion</h2>
 <p>Ceramic floor tile installation is a worthwhile investment for Morris County homeowners looking for attractive, durable, and easy-to-maintain flooring. However, the quality of the finished floor depends on more than the tile itself. Proper surface preparation, suitable installation materials, accurate placement, and professional finishing all contribute to lasting results.</p>
@@ -262,7 +262,7 @@ export const ceramicFloorTileInstallationMorrisCountyNjSchema = {
       name: "Metro Group Construction Tiles & Stones NJ",
       url: "https://www.metrogroupconstruction.com/",
       telephone: "+1-551-206-7097",
-      email: "info@tilesandstonesnj.com",
+      email: "info@metrogroupconstruction.com ",
       areaServed: {
         "@type": "AdministrativeArea",
         name: "Morris County, New Jersey",
@@ -270,7 +270,7 @@ export const ceramicFloorTileInstallationMorrisCountyNjSchema = {
       contactPoint: {
         "@type": "ContactPoint",
         telephone: "+1-551-206-7097",
-        email: "info@tilesandstonesnj.com",
+        email: "info@metrogroupconstruction.com ",
         contactType: "customer service",
         areaServed: "Morris County, NJ",
         availableLanguage: "English",

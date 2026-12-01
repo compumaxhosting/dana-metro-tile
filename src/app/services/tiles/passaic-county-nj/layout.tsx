@@ -119,7 +119,7 @@ export default function FlooringTileInstallationPassaicNjLayout({
           "name": "Metro Group Construction Tiles & Stones NJ",
           "url": "https://www.metrogroupconstruction.com/",
           "telephone": "+1-551-206-7097",
-          "email": "info@tilesandstonesnj.com",
+          "email": "info@metrogroupconstruction.com ",
         },
         "areaServed": {
           "@type": "AdministrativeArea",

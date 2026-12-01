@@ -103,7 +103,7 @@ export default function StoneInstallationBergenCountyNjLayout({
         "description": "Tile, stone and masonry contractor serving Bergen County and Northern New Jersey.",
         "url": "https://www.metrogroupconstruction.com/",
         "telephone": "+1-551-206-7097",
-        "email": "info@tilesandstonesnj.com",
+        "email": "info@metrogroupconstruction.com ",
         "areaServed": [
           {
             "@type": "AdministrativeArea",

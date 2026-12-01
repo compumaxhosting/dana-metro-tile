@@ -58,8 +58,8 @@ const Footer = () => {
                 551 206 7097
               </a>
 
-              <a href="mailto:info@tilesandstonesnj.com" className="block hover:text-premium-beige transition-colors">
-                info@tilesandstonesnj.com
+              <a href="mailto:info@metrogroupconstruction.com " className="block hover:text-premium-beige transition-colors">
+                info@metrogroupconstruction.com 
               </a>
 
               <p>Wayne, NJ · By appointment</p>
