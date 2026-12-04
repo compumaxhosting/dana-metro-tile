@@ -58,7 +58,7 @@ const Footer = () => {
                 551 206 7097
               </a>
 
-              <a href="mailto:info@metrogroupconstruction.com " className="block hover:text-premium-beige transition-colors">
+              <a href="mailto:info@metrogroupconstruction.com " className="block break-words md:break-all lg:break-normal hover:text-premium-beige transition-colors">
                 info@metrogroupconstruction.com 
               </a>
 
@@ -82,6 +82,8 @@ const Footer = () => {
           <div className="flex items-center gap-4">
             <a
               href="https://www.instagram.com/tiles.stones.masonry.nj/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white transition-transform hover:scale-110"
             >
@@ -90,6 +92,8 @@ const Footer = () => {
 
             <a
               href="https://www.facebook.com/profile.php?id=61594003410457"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Facebook"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-[#1877F2] text-white transition-transform hover:scale-110"
             >
@@ -98,6 +102,8 @@ const Footer = () => {
 
             <a
               href="https://www.tiktok.com"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="TikTok"
               className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110"
             >

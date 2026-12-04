@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Metro Group Construction Tiles & Stones NJ" }],
   alternates: {
-    canonical: "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj",
+    canonical: "https://www.metrogroupconstruction.com/services/masonry/wayne-nj",
   },
   robots: {
     index: true,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Custom Masonry Wayne NJ | Metro Group Construction Tiles & Stones NJ",
     description:
       "Custom masonry in Wayne, NJ for fireplaces, feature walls, exterior stonework and architectural features. Serving Northern New Jersey.",
-    url: "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj",
+    url: "https://www.metrogroupconstruction.com/services/masonry/wayne-nj",
     siteName: "Metro Group Construction Tiles & Stones NJ",
     images: [
       {
@@ -63,11 +63,11 @@ export default function MasonryServicesWayneCountyNjLayout({
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj#service",
+        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj#service",
         "name": "Custom Masonry Services in Wayne County, NJ",
         "serviceType": "Masonry Services",
         "description": "Custom masonry services for residential and commercial properties in Wayne County, New Jersey, including stonework, fireplaces, feature walls, exterior masonry and architectural detailing.",
-        "url": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj",
+        "url": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj",
         "provider": {
           "@type": "LocalBusiness",
           "@id": "https://www.metrogroupconstruction.com/#organization",
@@ -127,24 +127,24 @@ export default function MasonryServicesWayneCountyNjLayout({
       },
       {
         "@type": "WebPage",
-        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj#webpage",
-        "url": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj",
+        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj#webpage",
+        "url": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj",
         "name": "Custom Masonry Wayne NJ | Metro Group Construction Tiles & Stones NJ",
         "description": "Custom masonry in Wayne, NJ for fireplaces, feature walls, exterior stonework and architectural features. Serving Northern New Jersey.",
         "isPartOf": {
           "@id": "https://www.metrogroupconstruction.com/#website"
         },
         "about": {
-          "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj#service"
+          "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj#service"
         },
         "breadcrumb": {
-          "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj#breadcrumb"
+          "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj#breadcrumb"
         },
         "inLanguage": "en-US"
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj#breadcrumb",
+        "@id": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -168,7 +168,7 @@ export default function MasonryServicesWayneCountyNjLayout({
             "@type": "ListItem",
             "position": 4,
             "name": "Wayne County Masonry Services",
-            "item": "https://www.metrogroupconstruction.com/services/masonry/wayne-county-nj"
+            "item": "https://www.metrogroupconstruction.com/services/masonry/wayne-nj"
           }
         ]
       },

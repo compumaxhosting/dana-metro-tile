@@ -31,13 +31,13 @@ const Topbar = () => {
           </div>
 
           <div className="flex items-center gap-4 text-theme-cream">
-            <a href="https://www.instagram.com/tiles.stones.masonry.nj/" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-1.5 text-white transition-transform hover:scale-110">
+            <a href="https://www.instagram.com/tiles.stones.masonry.nj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-1.5 text-white transition-transform hover:scale-110">
               <FiInstagram aria-hidden="true" size={14} />
             </a>
-            <a href="https://www.facebook.com/profile.php?id=61594003410457" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-1.5 text-white transition-transform hover:scale-110">
+            <a href="https://www.facebook.com/profile.php?id=61594003410457" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-1.5 text-white transition-transform hover:scale-110">
               <FiFacebook aria-hidden="true" size={14} />
             </a>
-            <a href="https://www.tiktok.com" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-1.5 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-1.5 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
               <FaTiktok aria-hidden="true" size={14} />
             </a>
           </div>
@@ -54,13 +54,13 @@ const Topbar = () => {
           </a>
 
           <div className="flex items-center gap-4 text-theme-cream">
-            <a href="https://www.instagram.com/tiles.stones.masonry.nj/" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-1.5 text-white transition-transform hover:scale-110">
+            <a href="https://www.instagram.com/tiles.stones.masonry.nj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-1.5 text-white transition-transform hover:scale-110">
               <FiInstagram aria-hidden="true" size={14} />
             </a>
-            <a href="https://www.facebook.com/profile.php?id=61594003410457" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-1.5 text-white transition-transform hover:scale-110">
+            <a href="https://www.facebook.com/profile.php?id=61594003410457" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-1.5 text-white transition-transform hover:scale-110">
               <FiFacebook aria-hidden="true" size={14} />
             </a>
-            <a href="https://www.tiktok.com" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-1.5 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-1.5 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
               <FaTiktok aria-hidden="true" size={14} />
             </a>
           </div>
@@ -68,13 +68,13 @@ const Topbar = () => {
 
         {/* --- MOBILE VIEW (below 768px): Social Icons Centered --- */}
         <div className="flex md:hidden items-center justify-center gap-6 w-full text-theme-cream py-2">
-          <a href="https://www.instagram.com/tiles.stones.masonry.nj/" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-2 text-white transition-transform hover:scale-110">
+          <a href="https://www.instagram.com/tiles.stones.masonry.nj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex items-center justify-center rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-2 text-white transition-transform hover:scale-110">
             <FiInstagram aria-hidden="true" size={22} />
           </a>
-          <a href="https://www.facebook.com/profile.php?id=61594003410457" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-2 text-white transition-transform hover:scale-110">
+          <a href="https://www.facebook.com/profile.php?id=61594003410457" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex items-center justify-center rounded-full bg-[#1877F2] p-2 text-white transition-transform hover:scale-110">
             <FiFacebook aria-hidden="true" size={22} />
           </a>
-          <a href="https://www.tiktok.com" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-2 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="flex items-center justify-center rounded-full border-2 border-[#25F4EE] bg-black p-2 text-white shadow-[2px_2px_0_#FE2C55] transition-transform hover:scale-110">
             <FaTiktok aria-hidden="true" size={22} />
           </a>
         </div>

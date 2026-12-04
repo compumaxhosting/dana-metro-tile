@@ -20,7 +20,7 @@ export const servicePageServices: ServiceItem[] = [
       "Bathroom & kitchen detailing",
       "Precise finishing & grout work",
     ],
-    href: "/services/tiles/wayne-county-nj", // <-- Add your specific link here
+    href: "/services/tiles/wayne-nj",
   },
   {
     number: "02",
@@ -34,7 +34,7 @@ export const servicePageServices: ServiceItem[] = [
       "Countertops & vanities",
       "Book-matched surfaces",
     ],
-    href: "/services/stones/wayne-county-nj", // <-- Add your specific link here
+    href: "/services/stones/wayne-nj",
   },
   {
     number: "03",
@@ -48,6 +48,6 @@ export const servicePageServices: ServiceItem[] = [
       "Outdoor & interior builds",
       "Craftsmanship-led execution",
     ],
-    href: "/services/masonry/wayne-county-nj", // <-- Add your specific link here
+    href: "/services/masonry/wayne-nj",
   },
 ];

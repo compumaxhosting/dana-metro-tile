@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Metro Group Construction Tiles & Stones NJ" }],
   alternates: {
-    canonical: "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj",
+    canonical: "https://www.metrogroupconstruction.com/services/tiles/wayne-nj",
   },
   robots: {
     index: true,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title: "Tile Services in Wayne, NJ | Installation & Repair",
     description:
       "Professional tile services in Wayne, NJ for installation, repair, remodeling, flooring, backsplashes, bathrooms, showers, and large-format tile.",
-    url: "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj",
+    url: "https://www.metrogroupconstruction.com/services/tiles/wayne-nj",
     siteName: "Metro Group Construction Tiles & Stones NJ",
     images: [
       {
@@ -78,9 +78,9 @@ export default function TileServicesWayneNjLayout({
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj#service",
+        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj#service",
         "name": "Tile and Floor Services in Wayne, NJ",
-        "url": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj",
+        "url": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj",
         "description":
           "Professional tile installation, repair, remodeling, and flooring services for residential and commercial projects in Wayne, NJ and surrounding North Jersey communities.",
         "serviceType": [
@@ -93,6 +93,9 @@ export default function TileServicesWayneNjLayout({
           "Kitchen Backsplash Installation",
           "Large-Format Tile Installation",
           "Grout Repair",
+          "Tile Refinishing and Regrouting",
+          "Tile Removal",
+          "Masonry and Stone Installation",
         ],
         "areaServed": [
           {
@@ -131,8 +134,8 @@ export default function TileServicesWayneNjLayout({
       },
       {
         "@type": "WebPage",
-        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj#webpage",
-        "url": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj",
+        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj#webpage",
+        "url": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj",
         "name": "Tile Services in Wayne, NJ | Install, Repair & Remodel",
         "description":
           "Tile installation, repair, remodeling, and floor services in Wayne, NJ for residential and commercial projects.",
@@ -143,16 +146,16 @@ export default function TileServicesWayneNjLayout({
           "url": "https://www.metrogroupconstruction.com/",
         },
         "about": {
-          "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj#service",
+          "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj#service",
         },
         "breadcrumb": {
-          "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj#breadcrumb",
+          "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj#breadcrumb",
         },
         "inLanguage": "en-US",
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj#breadcrumb",
+        "@id": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -170,7 +173,7 @@ export default function TileServicesWayneNjLayout({
             "@type": "ListItem",
             "position": 3,
             "name": "Tile Services in Wayne, NJ",
-            "item": "https://www.metrogroupconstruction.com/services/tiles/wayne-county-nj",
+            "item": "https://www.metrogroupconstruction.com/services/tiles/wayne-nj",
           },
         ],
       },

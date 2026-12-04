@@ -4,7 +4,7 @@ import { blogs } from "@/data/blogs";
 const siteUrl = "https://www.metrogroupconstruction.com";
 const serviceTypes = ["tiles", "stones", "masonry"];
 const serviceAreas = [
-  "wayne-county-nj",
+  "wayne-nj",
   "passaic-county-nj",
   "bergen-county-nj",
   "morris-county-nj",
@@ -30,10 +30,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...serviceTypes.flatMap((serviceType) =>
       serviceAreas.map((serviceArea) => ({
-        url: `${siteUrl}/services/${serviceType}/${serviceArea === "wayne-county-nj" ? "wayne-nj" : serviceArea}`,
+        url: `${siteUrl}/services/${serviceType}/${serviceArea}`,
         lastModified: new Date(),
         changeFrequency: "monthly" as const,
-        priority: serviceArea === "wayne-county-nj" ? 0.64 : 0.512,
+        priority: serviceArea === "wayne-nj" ? 0.64 : 0.512,
       })),
     ),
     ...blogs.map((blog) => ({

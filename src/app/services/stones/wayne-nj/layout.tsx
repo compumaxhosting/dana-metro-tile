@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Metro Group Construction Tiles & Stones NJ" }],
   alternates: {
-    canonical: "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj",
+    canonical: "https://www.metrogroupconstruction.com/services/stones/wayne-nj",
   },
   robots: {
     index: true,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Natural Stone in Wayne, NJ | Metro Group Construction Tiles & Stones NJ",
     description:
       "Explore premium natural stone in Wayne, NJ, including marble, quartzite, travertine and onyx for custom countertops, fireplaces and feature walls.",
-    url: "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj",
+    url: "https://www.metrogroupconstruction.com/services/stones/wayne-nj",
     siteName: "Metro Group Construction Tiles & Stones NJ",
     images: [
       {
@@ -64,23 +64,23 @@ export default function NaturalStoneWayneCountyNjLayout({
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj#webpage",
-        "url": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj",
+        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-nj#webpage",
+        "url": "https://www.metrogroupconstruction.com/services/stones/wayne-nj",
         "name": "Natural Stone & Slabs in Wayne County, NJ | Metro Group Construction Tiles & Stones NJ",
         "description": "Explore premium natural stone and stone slabs in Wayne County, NJ for countertops, fireplaces, walls and custom architectural applications.",
         "isPartOf": {
           "@id": "https://www.metrogroupconstruction.com/#website"
         },
         "breadcrumb": {
-          "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj#breadcrumb"
+          "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-nj#breadcrumb"
         },
         "about": {
-          "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj#service"
+          "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-nj#service"
         }
       },
       {
         "@type": "Service",
-        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj#service",
+        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-nj#service",
         "name": "Natural Stone & Slabs in Wayne County, NJ",
         "serviceType": "Natural Stone Supply",
         "description": "Premium natural stone and stone slabs serving homeowners, designers, contractors and businesses throughout Wayne County, New Jersey.",
@@ -92,7 +92,7 @@ export default function NaturalStoneWayneCountyNjLayout({
         "provider": {
           "@id": "https://www.metrogroupconstruction.com/#business"
         },
-        "url": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj"
+        "url": "https://www.metrogroupconstruction.com/services/stones/wayne-nj"
       },
       {
         "@type": "LocalBusiness",
@@ -108,7 +108,7 @@ export default function NaturalStoneWayneCountyNjLayout({
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj#breadcrumb",
+        "@id": "https://www.metrogroupconstruction.com/services/stones/wayne-nj#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -132,7 +132,7 @@ export default function NaturalStoneWayneCountyNjLayout({
             "@type": "ListItem",
             "position": 4,
             "name": "Wayne County, NJ",
-            "item": "https://www.metrogroupconstruction.com/services/stones/wayne-county-nj"
+            "item": "https://www.metrogroupconstruction.com/services/stones/wayne-nj"
           }
         ]
       },
