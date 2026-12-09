@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageScrollReveal from "@/components/layout/PageScrollReveal";
 
 export const metadata: Metadata = {
   // 'absolute' bypasses the root layout template to use this exact title
@@ -278,7 +279,7 @@ export default function ContactLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      {children}
+      <PageScrollReveal>{children}</PageScrollReveal>
     </>
   );
 }

@@ -5,13 +5,18 @@ const AboutHero = () => {
         <>
         <PageHero
             backgroundImage={"/images/g1.webp"}
-            subtitle="ABOUT US"
+            animateEntrance
+            subtitle={
+                <span className="underline-reveal">
+                    ABOUT US
+                </span>
+            }
             title={
                 <>
-                    About Metro Group Construction –<span className="italic text-premium-beige">Tile, Stone & Masonry Experts in NJ</span>
+                    <span className="block lg:whitespace-nowrap">About Metro Group Construction</span>
                 </>
             }
-            description="For years we've been delivering premium craftsmanship across New Jersey."
+            description="Professional Tile, Stone & Masonry Contractors in Wayne, NJ"
         />
         </>
     )

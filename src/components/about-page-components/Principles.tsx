@@ -1,65 +1,43 @@
-const principles = [
-  {
-    number: "I",
-    title: "Material first",
-    description:
-      "The stone leads the design. Pattern, cut, and layout follow the vein.",
-  },
-  {
-    number: "II",
-    title: "Patience",
-    description:
-      "We work at the pace precision demands. Never rushed, never approximate.",
-  },
-  {
-    number: "III",
-    title: "Discretion",
-    description:
-      "Quiet installs, clean sites, and complete confidentiality on private commissions.",
-  },
-];
+"use client";
+
+import { motion, useReducedMotion } from "framer-motion";
 
 export default function Principles() {
+  const prefersReducedMotion = useReducedMotion();
+  const revealDuration = prefersReducedMotion ? 0 : 0.8;
+
   return (
-    <section className="bg-[#1e1916] py-32">
+    <section className="bg-[#1e1916] pt-16 pb-24 md:pt-20 md:pb-28">
       <div className="max-w-[1220px] mx-auto px-6">
         {/* Heading */}
-        <div className="mb-20">
-          <p className="font-sans text-[12px] uppercase tracking-[5px] text-premium-beige mb-6">
-            Principles
-          </p>
+        <motion.div
+          className="text-center"
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: revealDuration, ease: "easeOut" }}
+        >
+          <div className="mx-auto mb-6 w-fit">
+            <h2 className="font-cormorant text-[38px] leading-tight text-premium-beige sm:text-[44px] md:text-[50px]">
+              Our Approach to Craftsmanship
+            </h2>
+          </div>
 
-          <h2 className="font-cormorant text-[50px] md:text-[60px] leading-[1.05] text-theme-cream max-w-[780px]">
-            Three commitments we{" "}
-            <span className="italic text-premium-beige">will not compromise.</span>
-          </h2>
-        </div>
-
-        {/* Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 bg-[#130E0B] border border-[#3A312D]">
-          {principles.map((item, index) => (
-            <div
-              key={item.number}
-              className={`px-10 py-8 ${
-                index !== principles.length - 1
-                  ? "border-b lg:border-b-0 lg:border-r border-[#3A312D]"
-                  : ""
-              }`}
-            >
-              <h3 className="font-cormorant text-[46px] text-[#C88733] mb-5">
-                {item.number}
-              </h3>
-
-              <h4 className="font-cormorant text-[22px] text-theme-cream mb-3">
-                {item.title}
-              </h4>
-
-              <p className="font-sans text-[14px] leading-6 text-theme-cream/75">
-                {item.description}
-              </p>
-            </div>
-          ))}
-        </div>
+          <div className="mx-auto mt-10 max-w-[820px] space-y-6 font-sans text-[18px] leading-8 text-theme-cream/75">
+            <p>
+              We partner with a select group of architects, interior designers and homeowners who value
+              quality materials, thoughtful design and exceptional workmanship.
+            </p>
+            <p>
+              Every project is personally overseen, from selecting natural stone and tile materials to the
+              final installation details and finishing touches.
+            </p>
+            <p>
+              At Metro Group Construction, we believe material integrity, precision and skilled
+              craftsmanship are the foundation of exceptional results.
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

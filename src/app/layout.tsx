@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { ViewTransition } from "react";
 import { Geist, Geist_Mono, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 
@@ -26,11 +27,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.metrogroupconstruction.com"),
   
   title: {
-    default: "Tile, Stone & Masonry Contractors in Wayne, NJ | Metro Group Construction",
+    default: "Metro Group Construction | Tile, Stone & Masonry in Wayne, NJ",
     template: "%s | Metro Group Construction Tiles & Stones NJ", 
   },
   
-  description: "Metro Group Construction provides professional tile, stone, marble, porcelain and masonry installation services in Wayne, NJ. Contact us for quality craftsmanship and custom solutions.",
+  description: "Metro Group Construction provides professional tile installation, stonework and masonry services in Wayne, NJ and surrounding Northern New Jersey counties. Contact us to discuss your project.",
   
   keywords: [
     "tile contractor Wayne NJ",
@@ -280,7 +281,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col font-cormorant">
-        {children}
+        <ViewTransition name="route-content" default="auto">
+          {children}
+        </ViewTransition>
       </body>
     </html>
   );

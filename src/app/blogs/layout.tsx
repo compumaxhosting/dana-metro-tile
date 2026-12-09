@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import PageScrollReveal from "@/components/layout/PageScrollReveal";
 
 // 1. Viewport Configuration (Theme Color)
 export const viewport: Viewport = {
@@ -284,7 +285,7 @@ export default function BlogIndexLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      {children}
+      <PageScrollReveal>{children}</PageScrollReveal>
     </>
   );
 }

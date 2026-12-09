@@ -1,153 +1,125 @@
+"use client";
+
+import { motion, useReducedMotion, type Variants } from "framer-motion";
 import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
+import PortfolioProjectGallery from "./PortfolioProjectGallery";
 
-const projects = [
-  {
-    id: 1,
-    title: "Calacatta Gold Suite",
-    category: "MASTER BATH",
-    image: "/images/a4.webp",
-    featured: true,
+const portfolioContainerVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: { staggerChildren: 0.1 },
   },
-  {
-    id: 2,
-    title: "Onyx Vein Foyer",
-    category: "FOYER",
-    image: "/images/b1.webp",
+};
+
+const portfolioEyebrowVariants: Variants = {
+  hidden: { opacity: 0, scaleX: 0.82 },
+  visible: {
+    opacity: 1,
+    scaleX: 1,
+    transition: { duration: 0.4, ease: "easeOut" },
   },
-  {
-    id: 3,
-    title: "Ivory Subway Kitchen",
-    category: "KITCHEN",
-    image: "/images/b2.webp",
+};
+
+const portfolioTitleVariants: Variants = {
+  hidden: { opacity: 0, y: 24 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: "easeOut" },
   },
-  {
-    id: 4,
-    title: "Silver Marble Shower",
-    category: "WET ROOM",
-    image: "/images/b3.webp",
+};
+
+const portfolioCopyVariants: Variants = {
+  hidden: { opacity: 0, x: -22 },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.45, ease: "easeOut" },
   },
-  {
-    id: 5,
-    title: "Travertine Herringbone",
-    category: "FLOORING",
-    image: "/images/b4.webp",
+};
+
+const portfolioGalleryVariants: Variants = {
+  hidden: { opacity: 0, y: 28, scale: 0.95 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: { duration: 0.6, ease: "easeOut" },
   },
-];
+};
+
+const portfolioActionVariants: Variants = {
+  hidden: { opacity: 0, y: 18, scale: 0.92 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: { duration: 0.42, ease: "easeOut" },
+  },
+};
 
 export default function PortfolioHome() {
-  const featured = projects[0];
-  const others = projects.slice(1);
+  const prefersReducedMotion = useReducedMotion();
 
   return (
-    <section className="bg-theme-cream py-20 lg:py-28">
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        {/* Heading */}
+    <section className="bg-theme-cream px-5 py-20 md:py-28">
+      <motion.div
+        className="motion-reveal-item mx-auto max-w-5xl text-center"
+        initial={prefersReducedMotion ? false : "hidden"}
+        whileInView={prefersReducedMotion ? undefined : "visible"}
+        viewport={{ once: true, amount: 0.15 }}
+        variants={portfolioContainerVariants}
+      >
+        <motion.p
+          variants={portfolioEyebrowVariants}
+          className="motion-reveal-item mb-5 inline-block border-b border-caramel pb-2 text-xs uppercase tracking-[0.4em] text-caramel font-sans"
+        >
+          Our Recent Construction &amp; Installation Projects
+        </motion.p>
 
-        <div className="mb-14 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <p className="mb-5 text-xs uppercase tracking-[0.45em] text-caramel font-sans">
-              Portfolio
-            </p>
+        <motion.h2
+          variants={portfolioTitleVariants}
+          className="motion-reveal-item font-cormorant text-[clamp(36px,4.5vw,64px)] leading-[1.08] text-premium-black"
+        >
+          <span className="block">Craftsmanship You Can See.</span>
+          <span className="block">Quality You Can Appreciate.</span>
+        </motion.h2>
 
-            <h2 className="font-cormorant text-5xl leading-none text-[#14110f] md:text-7xl">
-              Selected{" "}
-              <span className="italic text-caramel">
-                works.
-              </span>
-            </h2>
-          </div>
+        <motion.div
+          variants={portfolioCopyVariants}
+          className="motion-reveal-item mx-auto mt-8 max-w-4xl space-y-5 font-sans text-[17px] leading-8 text-premium-black/80"
+        >
+          <p>
+            Explore selected projects completed by Metro Group Construction,
+            showcasing our expertise in tile installation, marble, natural
+            stone and custom masonry.
+          </p>
+          <p>
+            From luxury bathroom installations and elegant kitchen tilework to
+            distinctive stone features and detailed flooring, our portfolio
+            reflects our commitment to precision and thoughtful craftsmanship.
+          </p>
+          <p>
+            Each project is approached with careful attention to materials,
+            design and finishing details.
+          </p>
+        </motion.div>
 
-          <Link href="/gallery" className="group flex w-fit items-center gap-3 border-b border-premium-black pb-2 text-xs uppercase tracking-[0.35em] text-caramel font-sans">
-            See Full Gallery
+        <motion.div variants={portfolioGalleryVariants} className="motion-reveal-item">
+          <PortfolioProjectGallery />
+        </motion.div>
 
-            <ArrowUpRight aria-hidden="true"
-              size={16}
-              className="transition group-hover:-translate-y-1 group-hover:translate-x-1"
-            />
+        <motion.div variants={portfolioActionVariants} className="motion-reveal-item mt-10">
+          <Link
+            href="/gallery"
+            className="inline-flex min-h-12 items-center justify-center gap-3 bg-caramel px-8 font-sans text-[13px] uppercase tracking-[0.25em] text-white transition-colors hover:bg-[#9f6a25]"
+          >
+            View Our Project Gallery
+            <ArrowUpRight aria-hidden="true" size={16} />
           </Link>
-        </div>
-
-        {/* Desktop */}
-
-        <div className="hidden gap-4 lg:grid lg:grid-cols-12">
-          {/* Featured */}
-
-          <div className="col-span-8">
-            <PortfolioCard {...featured} height="h-[620px]" />
-          </div>
-
-          {/* Right */}
-
-          <div className="col-span-4">
-            <PortfolioCard {...others[0]} height="h-[620px]" />
-          </div>
-
-          {/* Bottom */}
-
-          {others.slice(1).map((project) => (
-            <div
-              key={project.id}
-              className="col-span-4"
-            >
-              <PortfolioCard
-                {...project}
-                height="h-[420px]"
-              />
-            </div>
-          ))}
-        </div>
-
-        {/* Mobile */}
-
-        <div className="space-y-5 lg:hidden">
-          {projects.map((project) => (
-            <PortfolioCard
-              key={project.id}
-              {...project}
-              height="h-[420px]"
-            />
-          ))}
-        </div>
-      </div>
+        </motion.div>
+      </motion.div>
     </section>
-  );
-}
-
-interface CardProps {
-  image: string;
-  title: string;
-  category: string;
-  height: string;
-}
-
-function PortfolioCard({
-  image,
-  title,
-  category,
-  height,
-}: CardProps) {
-  return (
-    <div
-      className={`group relative overflow-hidden ${height}`}
-    >
-      <img
-        src={image}
-        alt={title}
-        className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-      />
-
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent" />
-
-      <div className="absolute bottom-8 left-8">
-        <p className="mb-3 text-[11px] uppercase tracking-[0.35em] text-premium-beige font-sans">
-          {category}
-        </p>
-
-        <h3 className="font-cormorant text-3xl text-white">
-          {title}
-        </h3>
-      </div>
-    </div>
   );
 }

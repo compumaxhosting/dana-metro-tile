@@ -1,3 +1,6 @@
+"use client";
+
+import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
 interface BreadCrumbProps {
@@ -12,7 +15,33 @@ interface BreadCrumbProps {
     text: string;
     href: string;
   };
+  animateOnScroll?: boolean;
 }
+
+const breadCrumbContainerVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: { staggerChildren: 0.1 },
+  },
+};
+
+const breadCrumbTextVariants: Variants = {
+  hidden: { opacity: 0, x: -30 },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
+
+const breadCrumbActionsVariants: Variants = {
+  hidden: { opacity: 0, x: 30 },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
 
 export default function BreadCrumb({
   label,
@@ -20,13 +49,26 @@ export default function BreadCrumb({
   highlight,
   primaryButton,
   secondaryButton,
+  animateOnScroll = false,
 }: BreadCrumbProps) {
+  const prefersReducedMotion = useReducedMotion();
+  const shouldAnimate = animateOnScroll && !prefersReducedMotion;
+
   return (
     <section className="bg-premium-black/80 py-10 lg:py-10">
       <div className="max-w-[1220px] mx-auto px-6">
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-16">
+        <motion.div
+          className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-16"
+          initial={shouldAnimate ? "hidden" : false}
+          whileInView={shouldAnimate ? "visible" : undefined}
+          viewport={{ once: true, amount: 0.3 }}
+          variants={breadCrumbContainerVariants}
+        >
           {/* Left */}
-          <div>
+          <motion.div
+            className="motion-reveal-item"
+            variants={breadCrumbTextVariants}
+          >
             <p className="font-sans text-[12px] uppercase tracking-[5px] text-premium-beige mb-8">
               {label}
             </p>
@@ -35,10 +77,13 @@ export default function BreadCrumb({
               {title}{" "}
               <span className="italic text-premium-beige">{highlight}</span>
             </h3>
-          </div>
+          </motion.div>
 
           {/* Right */}
-<div className="flex flex-col sm:flex-row gap-4 w-full lg:w-auto lg:shrink-0">
+<motion.div
+  className="motion-reveal-item flex flex-col sm:flex-row gap-4 w-full lg:w-auto lg:shrink-0"
+  variants={breadCrumbActionsVariants}
+>
   {primaryButton && (
     <a
       href={primaryButton.href}
@@ -57,8 +102,8 @@ export default function BreadCrumb({
       {secondaryButton.text}
     </a>
   )}
-</div>
-        </div>
+</motion.div>
+        </motion.div>
       </div>
     </section>
   );

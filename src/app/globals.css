@@ -24,12 +24,280 @@ html {
   color-scheme: light;
 }
 
+::view-transition-old(route-content) {
+  animation: 180ms ease-in both routeFadeOut;
+}
+
+::view-transition-new(route-content) {
+  animation: 280ms ease-out both routeFadeIn;
+}
+
+.route-page-open {
+  animation: 400ms ease-out both routePageEntrance;
+}
+
+@keyframes routePageEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.route-scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 450ms ease-out,
+    transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.route-scroll-reveal.route-scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes routeFadeOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes routeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(route-content),
+  ::view-transition-new(route-content) {
+    animation-duration: 0s;
+  }
+
+  .route-page-open {
+    animation: none;
+  }
+}
+
 @keyframes slideInBorder {
   from {
     width: 0;
   }
   to {
     width: 100%;
+  }
+}
+
+.underline-reveal {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.underline-reveal::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.5rem;
+  left: 0;
+  height: 1px;
+  background-color: currentColor;
+  content: "";
+  animation: slideInBorder 500ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .underline-reveal::after {
+    animation: none;
+  }
+}
+
+@keyframes aboutTextReveal {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.about-text-reveal {
+  animation: aboutTextReveal 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.about-text-reveal-delayed {
+  animation-delay: 180ms;
+}
+
+.about-text-reveal.underline-reveal::after {
+  animation-delay: 800ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-text-reveal,
+  .about-text-reveal-delayed {
+    animation: none;
+  }
+}
+
+@keyframes aboutHeroLabelEntrance {
+  from {
+    opacity: 0;
+    letter-spacing: 0.8em;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.45em;
+    transform: translateY(0);
+  }
+}
+
+.about-hero-subtitle {
+  animation: aboutHeroLabelEntrance 800ms ease-out both;
+}
+
+.about-hero-subtitle .underline-reveal::after {
+  animation-delay: 800ms;
+}
+
+@keyframes aboutHeroTitleEntrance {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+    transform: translateX(0);
+  }
+}
+
+.about-hero-title {
+  animation: aboutHeroTitleEntrance 800ms cubic-bezier(0.2, 0.7, 0.2, 1) 180ms both;
+}
+
+@keyframes aboutHeroDescriptionEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-hero-description {
+  animation: aboutHeroDescriptionEntrance 800ms ease-out 360ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-hero-subtitle,
+  .about-hero-title,
+  .about-hero-description {
+    animation: none;
+  }
+
+  .about-hero-subtitle .underline-reveal::after {
+    animation-delay: 0ms;
+  }
+}
+
+@keyframes homeHeroEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home-hero-subtitle {
+  animation: homeHeroEntrance 500ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.home-hero-title {
+  animation: homeHeroEntrance 600ms cubic-bezier(0.2, 0.7, 0.2, 1) 70ms both;
+}
+
+.home-hero-description {
+  animation: homeHeroEntrance 550ms cubic-bezier(0.2, 0.7, 0.2, 1) 160ms both;
+}
+
+.home-hero-actions {
+  animation: homeHeroEntrance 550ms cubic-bezier(0.2, 0.7, 0.2, 1) 240ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-subtitle,
+  .home-hero-title,
+  .home-hero-description,
+  .home-hero-actions {
+    animation: none;
+  }
+}
+
+.services-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.services-list li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.services-list li::before {
+  position: absolute;
+  top: 0.7em;
+  left: 0;
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 50%;
+  background-color: var(--premium-beige);
+  content: "";
+  animation: serviceDotBreathing 2.8s ease-in-out infinite;
+}
+
+@keyframes serviceDotBreathing {
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .route-scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .services-list li::before {
+    animation: none;
   }
 }
 
