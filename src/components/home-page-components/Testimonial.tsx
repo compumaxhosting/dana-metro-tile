@@ -7,7 +7,7 @@ export default function Testimonial() {
 
   return (
     <section className="bg-[#f2eee7] px-5 py-20 lg:py-32">
-      <div className="mx-auto max-w-4xl text-center">
+      <div className="mx-auto max-w-4xl text-left sm:text-center">
         <motion.h2
           className="motion-reveal-item font-cormorant text-[clamp(40px,5vw,64px)] leading-[1.08] text-premium-black"
           initial={
@@ -26,7 +26,7 @@ export default function Testimonial() {
           What Our Clients Say
         </motion.h2>
 
-        <div className="mx-auto mt-8 max-w-3xl space-y-5 font-sans text-[17px] leading-8 text-premium-black/80">
+        <div className="mx-auto mt-8 max-w-3xl space-y-5 text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center">
           <motion.p
             className="motion-reveal-item"
             initial={prefersReducedMotion ? false : { opacity: 0, x: -24 }}

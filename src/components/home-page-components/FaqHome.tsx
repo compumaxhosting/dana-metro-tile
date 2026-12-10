@@ -62,7 +62,7 @@ export default function FaqHome() {
     <section className="bg-black px-5 py-20 md:py-28">
       <div className="mx-auto max-w-4xl">
         <motion.h2
-          className="motion-reveal-item text-center font-cormorant text-[clamp(38px,4.5vw,64px)] leading-[1.08] text-white"
+          className="motion-reveal-item text-left font-cormorant text-[clamp(38px,4.5vw,64px)] leading-[1.08] text-white sm:text-center"
           initial={prefersReducedMotion ? false : { opacity: 0, y: -18 }}
           whileInView={
             prefersReducedMotion ? undefined : { opacity: 1, y: 0 }

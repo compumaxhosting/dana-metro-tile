@@ -49,7 +49,7 @@ export default function ServiceAreasHome() {
     <section className="bg-theme-cream px-5 py-20 md:py-28">
       <div className="mx-auto max-w-7xl">
         <motion.div
-          className="motion-reveal-item mx-auto max-w-4xl text-center"
+          className="motion-reveal-item mx-auto max-w-4xl text-left sm:text-center"
           initial={prefersReducedMotion ? false : { opacity: 0, y: -18 }}
           whileInView={
             prefersReducedMotion ? undefined : { opacity: 1, y: 0 }
@@ -60,7 +60,7 @@ export default function ServiceAreasHome() {
           <h2 className="font-cormorant text-[clamp(38px,4.5vw,64px)] leading-[1.08] text-premium-black">
             Our Service Areas in Northern New Jersey
           </h2>
-          <div className="mx-auto mt-6 max-w-3xl space-y-4 font-sans text-[17px] leading-8 text-premium-black/80">
+          <div className="mx-auto mt-6 max-w-3xl space-y-4 text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center">
             <p>
               Metro Group Construction proudly provides professional tile
               installation, stonework and masonry services throughout Northern
@@ -101,7 +101,7 @@ export default function ServiceAreasHome() {
         </motion.div>
 
         <motion.div
-          className="motion-reveal-item mx-auto mt-12 max-w-4xl space-y-4 text-center font-sans text-[17px] leading-8 text-premium-black/80"
+          className="motion-reveal-item mx-auto mt-12 max-w-4xl space-y-4 text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center"
           initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
           whileInView={
             prefersReducedMotion ? undefined : { opacity: 1, y: 0 }

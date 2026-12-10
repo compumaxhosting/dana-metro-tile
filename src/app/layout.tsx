@@ -256,6 +256,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <head>
         {/* Google tag (gtag.js) */}

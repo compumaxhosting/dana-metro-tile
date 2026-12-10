@@ -87,7 +87,7 @@ export default function BreadCrumb({
   {primaryButton && (
     <a
       href={primaryButton.href}
-      className="w-full sm:w-auto sm:min-w-[300px] bg-caramel hover:bg-premium-black text-theme-cream transition text-white uppercase tracking-[3px] md:tracking-[4px] text-[10px] md:text-[12px] font-sans px-6 md:px-10 py-4 flex items-center justify-center gap-3"
+      className="w-full sm:w-auto sm:min-w-[300px] bg-caramel hover:bg-premium-black text-theme-cream transition text-white uppercase tracking-[3px] md:tracking-[4px] text-[10px] md:text-[12px] font-sans px-6 md:px-10 py-4 flex items-center justify-start gap-3 sm:justify-center"
     >
       {primaryButton.text}
       <span className="text-base"><ArrowUpRight aria-hidden="true" /></span>
@@ -97,7 +97,7 @@ export default function BreadCrumb({
   {secondaryButton && (
     <a
       href={secondaryButton.href}
-      className="w-full sm:w-auto sm:min-w-[200px] border border-white/25 text-theme-cream hover:bg-white/5 transition uppercase tracking-[3px] md:tracking-[4px] text-[10px] md:text-[12px] font-sans px-6 md:px-10 py-4 flex items-center justify-center"
+      className="w-full sm:w-auto sm:min-w-[200px] border border-white/25 text-theme-cream hover:bg-white/5 transition uppercase tracking-[3px] md:tracking-[4px] text-[10px] md:text-[12px] font-sans px-6 md:px-10 py-4 flex items-center justify-start sm:justify-center"
     >
       {secondaryButton.text}
     </a>

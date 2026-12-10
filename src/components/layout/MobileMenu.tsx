@@ -86,8 +86,8 @@ export default function MobileMenu({
             className="fixed right-0 z-[60] w-full max-w-[420px] overflow-y-auto bg-premium-black"
             style={{ top: topOffset, height: `calc(100vh - ${topOffset}px)` }}
           >
-            <div className="flex min-h-full flex-col p-7 pt-8">
-              <span className="mb-8 text-xs tracking-[4px] text-premium-beige font-sans">
+            <div className="flex min-h-full flex-col px-5 pb-5 pt-4 sm:p-7 sm:pt-8">
+              <span className="mb-4 text-[10px] tracking-[4px] text-premium-beige font-sans sm:mb-8 sm:text-xs">
                 MENU
               </span>
 
@@ -118,7 +118,7 @@ export default function MobileMenu({
                               className="group flex flex-1 items-center justify-between py-6"
                             >
                               <span
-                                className={`font-cormorant text-4xl transition group-hover:text-[#c89a4b] ${
+                                className={`font-cormorant text-[clamp(1.5rem,3.8vh,2rem)] transition group-hover:text-[#c89a4b] sm:text-4xl ${
                                   isActive ? "italic text-premium-beige" : "text-white"
                                 }`}
                               >
@@ -135,7 +135,7 @@ export default function MobileMenu({
                               aria-expanded={servicesOpen}
                               aria-controls="mobile-services-dropdown"
                               onClick={() => setServicesOpen((current) => !current)}
-                              className="p-4 text-white/70 transition-colors hover:text-[#c89a4b]"
+                              className="p-3 text-white/70 transition-colors hover:text-[#c89a4b] sm:p-4"
                             >
                               <ChevronDown
                                 aria-hidden="true"
@@ -161,7 +161,7 @@ export default function MobileMenu({
                                       key={service.path}
                                       href={`/services/${service.path}/wayne-county-nj`}
                                       onClick={() => setOpen(false)}
-                                      className={`flex items-center justify-between py-3 font-cormorant text-2xl transition-colors hover:text-[#c89a4b] ${
+                                      className={`flex items-center justify-between py-2 font-cormorant text-xl transition-colors hover:text-[#c89a4b] sm:py-3 sm:text-2xl ${
                                         pathname.startsWith(`/services/${service.path}/`)
                                           ? "text-premium-beige"
                                           : "text-white/80"
@@ -182,10 +182,10 @@ export default function MobileMenu({
                         <Link
                           href={item.href}
                           onClick={() => setOpen(false)}
-                          className="group flex items-center justify-between border-b border-white/10 py-6"
+                          className="group flex items-center justify-between border-b border-white/10 py-3 sm:py-6"
                         >
                           <span
-                            className={`font-cormorant text-4xl transition group-hover:text-[#c89a4b] ${
+                            className={`font-cormorant text-[clamp(1.5rem,3.8vh,2rem)] transition group-hover:text-[#c89a4b] sm:text-4xl ${
                               isActive ? "italic text-premium-beige" : "text-white"
                             }`}
                           >
@@ -204,13 +204,13 @@ export default function MobileMenu({
 
               <a
                 href="tel:5512067097"
-                className="w-fit mx-auto mt-12 inline-flex items-center gap-3 bg-caramel text-white font-sans tracking-wide hover:bg-theme-cream hover:text-premium-black px-6 py-3 transition-colors duration-300"
+                className="mx-auto mt-4 inline-flex w-fit items-center gap-3 bg-caramel px-5 py-2.5 font-sans tracking-wide text-white transition-colors duration-300 hover:bg-theme-cream hover:text-premium-black sm:mt-12 sm:px-6 sm:py-3"
               >
                 <Phone aria-hidden="true" className="h-4 w-4" />
                 (551) 206-7097
               </a>
 
-              <p className="mt-8 text-sm leading-7 text-white/40 font-cormorant">
+              <p className="mt-3 text-xs leading-5 text-white/40 font-cormorant sm:mt-8 sm:text-sm sm:leading-7">
                 Premium Tile, Stone & Masonry Installation throughout New Jersey.
               </p>
             </div>

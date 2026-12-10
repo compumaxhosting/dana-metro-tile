@@ -61,7 +61,7 @@ const Disciplines = () => {
           whileInView={prefersReducedMotion ? undefined : "visible"}
           viewport={{ once: true, amount: 0.2 }}
           variants={servicesHeadingVariants}
-          className="motion-reveal-item mx-auto mb-12 max-w-5xl text-center font-cormorant text-[clamp(38px,5vw,68px)] leading-[1.1] text-white"
+          className="motion-reveal-item mx-auto mb-12 max-w-5xl text-left font-cormorant text-[clamp(38px,5vw,68px)] leading-[1.1] text-white sm:text-center"
         >
           Our Professional Construction &amp; Installation Services
         </motion.h2>
@@ -142,7 +142,7 @@ const Disciplines = () => {
           whileInView={prefersReducedMotion ? undefined : "visible"}
           viewport={{ once: true, amount: 0.2 }}
           variants={servicesActionVariants}
-          className="motion-reveal-item mt-12 flex justify-center"
+          className="motion-reveal-item mt-12 flex justify-start sm:justify-center"
         >
           <Link
             href="/services"

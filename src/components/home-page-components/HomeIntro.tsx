@@ -32,7 +32,7 @@ export default function HomeIntro() {
   return (
     <section className="bg-theme-cream px-5 pt-12 pb-20 sm:pt-14 sm:pb-24 md:pt-16 md:pb-28">
       <motion.div
-        className="motion-reveal-item mx-auto max-w-[1200px] text-center"
+        className="motion-reveal-item mx-auto max-w-[1200px] text-left sm:text-center"
         initial={prefersReducedMotion ? false : "hidden"}
         whileInView={prefersReducedMotion ? undefined : "visible"}
         viewport={{ once: true, amount: 0.2 }}
@@ -40,7 +40,7 @@ export default function HomeIntro() {
       >
         <motion.h3
           variants={introItemVariants}
-          className="motion-reveal-item mx-auto max-w-[900px] font-cormorant text-[28px] leading-[1.2] text-caramel sm:text-[34px] md:text-[40px]"
+          className="motion-reveal-item mx-auto max-w-[900px] text-left font-cormorant text-[28px] leading-[1.2] text-caramel sm:text-center sm:text-[34px] md:text-[40px]"
         >
           Professional Construction, Tile Installation, Stonework &amp; Masonry Services Across
           Northern New Jersey
@@ -48,7 +48,7 @@ export default function HomeIntro() {
 
         <motion.div
           variants={introItemVariants}
-          className="motion-reveal-item mx-auto mt-8 max-w-[800px] space-y-5 font-sans text-[16px] leading-8 text-premium-black/80 sm:text-[17px]"
+          className="motion-reveal-item mx-auto mt-8 max-w-[800px] space-y-5 text-left font-sans text-[16px] leading-8 text-premium-black/80 sm:text-center sm:text-[17px]"
         >
           <p>
             Welcome to Metro Group Construction, a professional construction company based in Wayne,
@@ -69,7 +69,7 @@ export default function HomeIntro() {
 
         <motion.div
           variants={introItemVariants}
-          className="motion-reveal-item mt-10 flex flex-col justify-center gap-4 sm:flex-row"
+          className="motion-reveal-item mt-10 flex flex-col items-start justify-center gap-4 sm:flex-row sm:items-center"
         >
           <Link
             href="/contact"

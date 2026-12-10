@@ -58,7 +58,7 @@ export default function WhyChooseMetro() {
   return (
     <section className="bg-[#f6f0e5] px-5 py-20 md:py-28">
       <div className="mx-auto max-w-7xl">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-4xl text-left sm:text-center">
           <motion.h2
             className="motion-reveal-item font-cormorant text-[clamp(38px,4.5vw,64px)] leading-[1.08] text-premium-black"
             initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.94 }}
@@ -71,7 +71,7 @@ export default function WhyChooseMetro() {
             Why Choose Metro Group Construction?
           </motion.h2>
           <motion.div
-            className="motion-reveal-item mx-auto mt-6 max-w-3xl space-y-4 font-sans text-[17px] leading-8 text-premium-black/80"
+            className="motion-reveal-item mx-auto mt-6 max-w-3xl space-y-4 text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center"
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
             whileInView={
               prefersReducedMotion ? undefined : { opacity: 1, y: 0 }
@@ -120,7 +120,7 @@ export default function WhyChooseMetro() {
         </motion.ul>
 
         <motion.p
-          className="motion-reveal-item mx-auto mt-12 max-w-4xl text-center font-sans text-[17px] leading-8 text-premium-black/80"
+          className="motion-reveal-item mx-auto mt-12 max-w-4xl text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center"
           initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
           whileInView={
             prefersReducedMotion ? undefined : { opacity: 1, y: 0 }

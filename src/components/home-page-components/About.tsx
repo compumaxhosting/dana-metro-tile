@@ -54,7 +54,7 @@ const About = () => {
     <section className="bg-[#f6f0e5] pt-12 pb-20 md:pt-16 md:pb-32">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <motion.div
-          className="motion-reveal-item mx-auto max-w-7xl text-center"
+          className="motion-reveal-item mx-auto max-w-7xl text-left sm:text-center"
           initial={prefersReducedMotion ? false : "hidden"}
           whileInView={prefersReducedMotion ? undefined : "visible"}
           viewport={{ once: true, amount: 0.2 }}
@@ -80,7 +80,7 @@ const About = () => {
 
           <motion.div
             variants={aboutCopyVariants}
-            className="motion-reveal-item mx-auto mt-10 max-w-4xl space-y-4 text-center text-[17px] leading-8 text-premium-black/80 font-sans sm:text-[18px] sm:leading-9"
+            className="motion-reveal-item mx-auto mt-10 max-w-4xl space-y-4 text-left text-[17px] leading-8 text-premium-black/80 font-sans sm:text-center sm:text-[18px] sm:leading-9"
           >
             <p>
               Metro Group Construction is a Wayne, NJ-based tile, stone and masonry contractor specializing in residential and commercial projects.

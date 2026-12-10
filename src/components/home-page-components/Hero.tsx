@@ -18,10 +18,10 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 mx-auto flex h-full max-w-7xl items-end px-5 pb-36 sm:px-8 sm:pb-40 lg:px-10 lg:pb-52">
-        <div className="max-w-full">
+        <div className="max-w-full text-left">
           {/* Subtitle */}
           <div className="home-hero-subtitle mb-5 flex items-center gap-4 sm:mb-8">
-            <span className="h-px w-12 bg-premium-beige" />
+            <span className="hidden h-px w-12 bg-premium-beige sm:block" />
 
             <p className="text-[11px] uppercase tracking-[0.35em] text-white font-sans">
               New Jersey · Tiles, Stones & Masonry
@@ -48,7 +48,7 @@ const Hero = () => {
           </p>
 
          {/* Buttons */}
-<div className="home-hero-actions mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:gap-5">
+<div className="home-hero-actions mt-8 flex flex-col items-start gap-4 sm:mt-10 sm:flex-row sm:items-center sm:gap-5">
   <Link href="/gallery" className="flex h-12 items-center justify-center gap-4 bg-caramel px-9 uppercase tracking-[0.3em] text-xs text-white transition hover:bg-[#9f6a25] font-sans">
     View The Gallery
     <ArrowUpRight aria-hidden="true" size={18} />

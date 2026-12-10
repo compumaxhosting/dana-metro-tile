@@ -145,7 +145,7 @@ export default function PortfolioProjectGallery() {
               </button>
             </div>
 
-            <div className="mt-4 flex flex-col items-center justify-between gap-4 sm:flex-row">
+            <div className="mt-4 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
               <h2
                 id="portfolio-preview-title"
                 className="font-cormorant text-2xl text-premium-black"

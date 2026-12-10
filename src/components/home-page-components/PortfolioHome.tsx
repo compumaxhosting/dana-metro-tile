@@ -65,7 +65,7 @@ export default function PortfolioHome() {
   return (
     <section className="bg-theme-cream px-5 py-20 md:py-28">
       <motion.div
-        className="motion-reveal-item mx-auto max-w-5xl text-center"
+        className="motion-reveal-item mx-auto max-w-5xl text-left sm:text-center"
         initial={prefersReducedMotion ? false : "hidden"}
         whileInView={prefersReducedMotion ? undefined : "visible"}
         viewport={{ once: true, amount: 0.15 }}
@@ -88,7 +88,7 @@ export default function PortfolioHome() {
 
         <motion.div
           variants={portfolioCopyVariants}
-          className="motion-reveal-item mx-auto mt-8 max-w-4xl space-y-5 font-sans text-[17px] leading-8 text-premium-black/80"
+          className="motion-reveal-item mx-auto mt-8 max-w-4xl space-y-5 text-left font-sans text-[17px] leading-8 text-premium-black/80 sm:text-center"
         >
           <p>
             Explore selected projects completed by Metro Group Construction,

@@ -28,12 +28,12 @@ const Footer = () => {
           </div>
 
           {/* Navigation */}
-          <div className="md:mx-auto">
-            <h3 className="mx-auto mb-8 max-w-[280px] text-center text-xs uppercase tracking-[0.35em] text-premium-beige">
+          <div className="w-full max-w-[280px] md:mx-auto">
+            <h3 className="mb-8 w-full text-center text-xs uppercase tracking-[0.35em] text-premium-beige">
               Navigate
             </h3>
 
-            <ul className="grid max-w-[280px] grid-cols-2 gap-x-8 gap-y-4 text-gray-300">
+            <ul className="grid w-full grid-cols-2 gap-x-8 gap-y-4 text-gray-300">
               {[
                 { label: "Home", href: "/" },
                 { label: "Services", href: "/services" },
