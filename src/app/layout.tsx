@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { ViewTransition } from "react";
 import { Geist, Geist_Mono, Cormorant_Garamond } from "next/font/google";
+import GoogleAnalyticsButtonTracker from "@/components/GoogleAnalyticsButtonTracker";
 import "./globals.css";
 
 export const cormorant = Cormorant_Garamond({
@@ -282,6 +283,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col font-cormorant">
+        <GoogleAnalyticsButtonTracker />
         <ViewTransition name="route-content" default="auto">
           {children}
         </ViewTransition>
