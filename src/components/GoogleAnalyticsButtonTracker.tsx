@@ -75,16 +75,16 @@ export default function GoogleAnalyticsButtonTracker() {
 
       if (isPhoneLink) {
         buttonCategory = "contact";
-        buttonName = "call_button";
+        buttonName = "phone_button";
       } else if (isEmailLink) {
         buttonCategory = "contact";
-        buttonName = "email_button";
+        buttonName = "gmail_button";
       } else if (isWhatsApp) {
         buttonCategory = "messaging";
         buttonName = "whatsapp_button";
       } else if (socialNetwork) {
         buttonCategory = "social_media";
-        buttonName = `${socialNetwork}_social_media_button`;
+        buttonName = `${socialNetwork}_button`;
       } else if (isButton && control.type === "submit") {
         buttonCategory = "form_submit";
         buttonName = buttonName ? `${buttonName}_button` : "submit_button";
@@ -111,7 +111,7 @@ export default function GoogleAnalyticsButtonTracker() {
             : hostname;
       }
 
-      window.gtag?.("event", "button_click", {
+      window.gtag?.("event", buttonName, {
         button_name: buttonName,
         button_category: buttonCategory,
         button_label: label || "unlabeled",
