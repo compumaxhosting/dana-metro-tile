@@ -1,4 +1,5 @@
 import { blogs } from "@/data/blogs";
+import Image from "next/image";
 import Link from "@/components/TargetBlankLink";
 import { ArrowUpRight } from "lucide-react";
 import Header from "@/components/layout/Header";
@@ -24,9 +25,11 @@ export default function AllBlogsPage() {
                 {/* Image */}
                 <div className="overflow-hidden">
                   <Link href={`/blogs/${article.slug}`}>
-                    <img
+                    <Image
                       src={article.image}
                       alt={article.title}
+                      width={800}
+                      height={600}
                       className="h-[300px] w-full object-cover transition duration-700 group-hover:scale-105 md:h-[380px]"
                     />
                   </Link>

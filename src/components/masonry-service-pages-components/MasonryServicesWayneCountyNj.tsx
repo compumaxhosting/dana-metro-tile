@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const MasonryServicesWayneCountyNj = () => {
   return (
@@ -67,9 +68,11 @@ const MasonryServicesWayneCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/a1.webp"
               alt="Custom Masonry Detailing and Craft in Wayne NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -196,13 +199,13 @@ const MasonryServicesWayneCountyNj = () => {
             <div className="bg-white p-6 shadow-sm border-t-4 border-[#403c38]">
               <h3 className="text-font-cormorant mb-3 text-2xl text-neutral-900">Fireplace Surrounds</h3>
               <p className="font-sans text-sm leading-relaxed text-neutral-700">
-                Anchor rooms with timeless stone hearths and floor-to-ceiling masonry designed to complement your room's exact proportions.
+                Anchor rooms with timeless stone hearths and floor-to-ceiling masonry designed to complement your room&apos;s exact proportions.
               </p>
             </div>
             <div className="bg-white p-6 shadow-sm border-t-4 border-[#403c38]">
               <h3 className="text-font-cormorant mb-3 text-2xl text-neutral-900">Architectural Accents</h3>
               <p className="font-sans text-sm leading-relaxed text-neutral-700">
-                Incorporate structural and decorative stonework that adds substance, character, and permanence to your property's architecture.
+                Incorporate structural and decorative stonework that adds substance, character, and permanence to your property&apos;s architecture.
               </p>
             </div>
             <div className="bg-white p-6 shadow-sm border-t-4 border-caramel">

@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const TileServicesPassaicCountyNj = () => {
   return (
@@ -18,7 +19,7 @@ const TileServicesPassaicCountyNj = () => {
             Metro Group Construction Tiles & Stones NJ provides residential and commercial tile services throughout Passaic County, NJ, including tile installation, repair, replacement, remodeling, floor installation, and floor tile repair.
           </p>
           <p className="font-sans mx-auto mt-4 max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Whether you're updating a bathroom, remodeling a kitchen, installing a new tile floor, repairing damaged tile, or completing a commercial project, we focus on careful preparation, accurate layouts, precise cuts, consistent grout lines, and clean finishing.
+            Whether you&apos;re updating a bathroom, remodeling a kitchen, installing a new tile floor, repairing damaged tile, or completing a commercial project, we focus on careful preparation, accurate layouts, precise cuts, consistent grout lines, and clean finishing.
           </p>
 
           {/* Interactive County Navigation Buttons */}
@@ -69,9 +70,11 @@ const TileServicesPassaicCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/hero-tiles.webp"
               alt="Professional Tile Installation in Passaic County"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -173,7 +176,7 @@ const TileServicesPassaicCountyNj = () => {
             Planning a Tile Project in Passaic County?
           </h2>
           <p className="font-sans mb-4 text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Whether you're planning a new tile installation, remodeling an existing bathroom or kitchen, replacing a damaged floor tile, or repairing an existing tiled surface, Metro Group Construction Tiles & Stones NJ provides services for suitable residential and commercial projects.
+            Whether you&apos;re planning a new tile installation, remodeling an existing bathroom or kitchen, replacing a damaged floor tile, or repairing an existing tiled surface, Metro Group Construction Tiles &amp; Stones NJ provides services for suitable residential and commercial projects.
           </p>
           <p className="font-sans mb-10 text-sm text-neutral-400 sm:text-base">
             *Service availability may vary depending on project location and scope.

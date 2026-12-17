@@ -48,10 +48,6 @@ export default function Header() {
       }
     };
 
-    if (mediaQuery.matches) {
-      setOpen(false);
-    }
-
     mediaQuery.addEventListener("change", handleResize);
     return () => mediaQuery.removeEventListener("change", handleResize);
   }, []);

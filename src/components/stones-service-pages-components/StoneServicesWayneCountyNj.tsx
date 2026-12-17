@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const StoneServicesWayneCountyNj = () => {
   return (
@@ -17,10 +18,10 @@ const StoneServicesWayneCountyNj = () => {
             At Metro Group Construction Tiles & Stones NJ, stone is more than a surface—it is a defining element of the space. Based in Wayne, NJ, we carefully source and select distinctive natural stone for residential and commercial projects throughout Passaic County, Bergen County, Morris County, and Essex County.
           </p>
           <p className="font-sans mx-auto mt-4 max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
-            From expressive marble and richly veined quartzite to warm travertine and dramatic onyx, every slab is considered for its natural character, movement, durability, and potential within the finished design. Our approach is material-first: we let the stone's natural beauty guide the layout, cuts, and overall application.
+            From expressive marble and richly veined quartzite to warm travertine and dramatic onyx, every slab is considered for its natural character, movement, durability, and potential within the finished design. Our approach is material-first: we let the stone&apos;s natural beauty guide the layout, cuts, and overall application.
           </p>
           <p className="font-sans mx-auto mt-4 max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Whether you're creating a statement fireplace in Wayne, a custom kitchen in Bergen County, an elegant bathroom in Morris County, or a dramatic feature wall in Essex or Passaic County, we help you find stone that brings depth, character, and permanence to the space.
+            Whether you&apos;re creating a statement fireplace in Wayne, a custom kitchen in Bergen County, an elegant bathroom in Morris County, or a dramatic feature wall in Essex or Passaic County, we help you find stone that brings depth, character, and permanence to the space.
           </p>
 
           {/* Interactive County Navigation Buttons */}
@@ -65,9 +66,11 @@ const StoneServicesWayneCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/f1.webp"
               alt="Premium Natural Stone Surfaces in North Jersey"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>

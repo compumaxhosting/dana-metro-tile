@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { ViewTransition } from "react";
+import Script from "next/script";
 import { Geist, Geist_Mono, Cormorant_Garamond } from "next/font/google";
 import GoogleAnalyticsButtonTracker from "@/components/GoogleAnalyticsButtonTracker";
 import "./globals.css";
@@ -260,19 +261,6 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-BW33N31ELB"></script>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-BW33N31ELB');
-            `,
-          }}
-        />
-
         {/* Pinterest Domain Verification */}
         <meta name="p:domain_verify" content="89b785854a5da7f0064a09fc3b8137f5" />
 
@@ -283,6 +271,18 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col font-cormorant">
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-BW33N31ELB"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-BW33N31ELB');
+          `}
+        </Script>
         <GoogleAnalyticsButtonTracker />
         <ViewTransition name="route-content" default="auto">
           {children}

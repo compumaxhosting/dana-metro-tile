@@ -1,13 +1,17 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
 const Hero = () => {
   return (
     <section className="relative h-[90svh] min-h-[640px] overflow-hidden sm:min-h-[700px]">
       {/* Background */}
-      <img
+      <Image
         src="/images/hero-tiles.webp"
         alt="Luxury Stone"
+        fill
+        priority
+        sizes="100vw"
         className="absolute inset-0 h-full w-full object-cover"
       />
 

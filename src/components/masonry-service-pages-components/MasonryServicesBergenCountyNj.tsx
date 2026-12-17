@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const MasonryServicesBergenCountyNj = () => {
   return (
@@ -11,7 +12,7 @@ const MasonryServicesBergenCountyNj = () => {
             Best Masonry Contractor in <span className="text-caramel">Bergen County NJ</span> | Reliable Masonry Services
           </h1>
           <p className="font-sans mx-auto max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Finding the right masonry contractor in Bergen County, NJ means looking beyond price. Quality masonry work should address the condition of the existing structure, use appropriate materials, and provide a finished result that performs well in New Jersey's changing weather conditions.
+            Finding the right masonry contractor in Bergen County, NJ means looking beyond price. Quality masonry work should address the condition of the existing structure, use appropriate materials, and provide a finished result that performs well in New Jersey&apos;s changing weather conditions.
           </p>
           <p className="font-sans mx-auto mt-4 max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
             Professional masonry services can include brick repair, stonework, repointing, masonry restoration, chimney work, retaining walls, and other exterior masonry projects. For older or historically significant buildings, the repair approach should also consider the original materials and architectural character.
@@ -65,9 +66,11 @@ const MasonryServicesBergenCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/a1.webp"
               alt="Reliable Masonry Services in Bergen County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -169,7 +172,7 @@ const MasonryServicesBergenCountyNj = () => {
             <div className="bg-white p-6 shadow-sm border-t-4 border-[#403c38]">
               <h3 className="text-font-cormorant mb-3 text-2xl text-neutral-900">Check Before Altering</h3>
               <p className="font-sans text-sm leading-relaxed text-neutral-700">
-                If a masonry project involves a historic property, verify the property's designation and applicable municipal requirements before beginning exterior alterations.
+                If a masonry project involves a historic property, verify the property&apos;s designation and applicable municipal requirements before beginning exterior alterations.
               </p>
             </div>
           </div>

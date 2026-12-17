@@ -27,12 +27,12 @@ export default function NotFound() {
 
         <h1 className="font-cormorant text-[56px] leading-[1.05] text-theme-cream md:text-[76px] lg:text-[92px]">
           This room{" "}
-          <span className="italic text-premium-beige">doesn't exist.</span>
+          <span className="italic text-premium-beige">doesn&apos;t exist.</span>
         </h1>
 
         <p className="mx-auto mt-8 max-w-2xl font-sans text-[17px] leading-8 text-white/70">
           Sometimes the finest spaces are the ones still waiting to be
-          discovered. The page you're looking for couldn't be found, but the
+          discovered. The page you&apos;re looking for couldn&apos;t be found, but the
           rest of our craftsmanship is just a click away.
         </p>
 

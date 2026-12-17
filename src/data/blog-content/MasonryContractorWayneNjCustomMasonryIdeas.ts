@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export const masonryContractorWayneNjCustomMasonryIdeasMeta = {
   title: "Masonry Contractor in Wayne, NJ | Metro Group Construction Tiles & Stones NJ",
   description:

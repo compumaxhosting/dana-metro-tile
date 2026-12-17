@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const MasonryServicesMorrisCountyNj = () => {
   return (
@@ -65,9 +66,11 @@ const MasonryServicesMorrisCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/a1.webp"
               alt="Practical Masonry Services for Morris County Properties"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>

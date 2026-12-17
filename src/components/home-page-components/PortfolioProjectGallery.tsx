@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "@/components/TargetBlankLink";
 import {
   ArrowUpRight,
@@ -74,9 +75,11 @@ export default function PortfolioProjectGallery() {
             aria-label={`Open ${project.title} image preview`}
             className="group relative aspect-[4/3] overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-caramel"
           >
-            <img
+            <Image
               src={project.image}
               alt={project.alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
             />
             <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
@@ -114,9 +117,12 @@ export default function PortfolioProjectGallery() {
             </button>
 
             <div className="relative">
-              <img
+              <Image
                 src={selectedProject.image}
                 alt={selectedProject.alt}
+                width={1600}
+                height={1000}
+                sizes="90vw"
                 className="mx-auto max-h-[65vh] w-full bg-premium-black object-contain"
               />
               <button

@@ -1,6 +1,7 @@
 import { blogs } from "@/data/blogs";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
+import Image from "next/image";
 import Link from "@/components/TargetBlankLink";
 
 // LAYOUT COMPONENTS
@@ -15,6 +16,12 @@ type Props = {
 };
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.metrogroupconstruction.com";
+
+export function generateStaticParams() {
+  return blogs.map((blog) => ({ slug: blog.slug }));
+}
+
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -132,16 +139,19 @@ export default async function SingleBlogPage({ params }: Props) {
 
               {/* Featured Main Image */}
               <div className="mb-10 overflow-hidden border border-[#E5E5E5] shadow-sm">
-                <img
+                <Image
                   src={blog.image}
                   alt={blog.title}
+                  width={1200}
+                  height={800}
+                  sizes="(max-width: 1024px) 100vw, 66vw"
                   className="w-full h-[380px] md:h-[480px] object-cover"
                 />
               </div>
 
               {/* Editorial Quote Box */}
               <div className="mb-12 bg-[#F9F8F6] p-8 border-l-2 border-[#C38A38] italic font-cormorant text-[20px] text-[#1A1A1A] leading-relaxed">
-                "Expert tile installation and remodeling can completely transform your home. Here’s everything you need to know in 2026."
+                &quot;Expert tile installation and remodeling can completely transform your home. Here&rsquo;s everything you need to know in 2026.&quot;
               </div>
 
               {/* Main HTML Content Body */}
@@ -158,9 +168,11 @@ export default async function SingleBlogPage({ params }: Props) {
               {/* Card 3: Single Clean Sidebar Image */}
               <div className="bg-white p-4 border border-[#E5E5E5] shadow-sm w-full text-center">
                 <div className="overflow-hidden mb-3">
-                  <img
+                  <Image
                     src="/images/a3.webp"
                     alt="Tile detail view"
+                    width={640}
+                    height={360}
                     className="w-full h-44 object-cover filter brightness-95"
                   />
                 </div>

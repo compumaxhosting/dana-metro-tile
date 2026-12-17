@@ -56,10 +56,6 @@ export default function MobileMenu({
     };
   }, [open, setOpen]);
 
-  useEffect(() => {
-    if (!open) setServicesOpen(false);
-  }, [open]);
-
   return (
     <AnimatePresence mode="wait">
       {open && (

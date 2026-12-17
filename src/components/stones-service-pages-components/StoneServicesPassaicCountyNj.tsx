@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const StoneServicesPassaicCountyNj = () => {
   return (
@@ -71,9 +72,11 @@ const StoneServicesPassaicCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/f1.webp"
               alt="Tile and Stone Selection in Passaic County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -129,7 +132,7 @@ const StoneServicesPassaicCountyNj = () => {
             <div className="bg-theme-cream p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8 border-l-4 border-caramel">
               <h3 className="text-font-cormorant mb-3 text-2xl text-caramel">Kitchens</h3>
               <p className="font-sans text-base leading-relaxed text-neutral-700">
-                A kitchen countertop or island can become one of the room's defining elements. Expressive stone can provide a visual anchor while coordinating with cabinetry, flooring, backsplashes, and architectural details.
+                A kitchen countertop or island can become one of the room&apos;s defining elements. Expressive stone can provide a visual anchor while coordinating with cabinetry, flooring, backsplashes, and architectural details.
               </p>
             </div>
 

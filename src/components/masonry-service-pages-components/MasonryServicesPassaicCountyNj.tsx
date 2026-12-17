@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const MasonryServicesPassaicCountyNj = () => {
   return (
@@ -11,7 +12,7 @@ const MasonryServicesPassaicCountyNj = () => {
             Expert Masonry Contractors Serving <span className="text-caramel">Passaic County, NJ</span>
           </h1>
           <p className="font-sans mx-auto max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Historic and older masonry properties require more than routine repairs. Brick, stone, mortar, and other masonry materials can deteriorate for different reasons, and the wrong repair approach can create additional problems. Professional masonry restoration should address the source of deterioration while preserving the property's appearance, character, and existing materials whenever practical.
+            Historic and older masonry properties require more than routine repairs. Brick, stone, mortar, and other masonry materials can deteriorate for different reasons, and the wrong repair approach can create additional problems. Professional masonry restoration should address the source of deterioration while preserving the property&apos;s appearance, character, and existing materials whenever practical.
           </p>
           <p className="font-sans mx-auto mt-4 max-w-3xl text-base leading-relaxed text-neutral-300 sm:text-lg">
             For property owners in Passaic County, NJ, masonry restoration can include brick repair, mortar repointing, stone restoration, chimney repairs, masonry replacement, and moisture-related repairs. For historically significant properties, the work may also need to account for local preservation requirements and the character of the original construction.
@@ -65,9 +66,11 @@ const MasonryServicesPassaicCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/a1.webp"
               alt="Masonry Restoration Services in Passaic County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -102,7 +105,7 @@ const MasonryServicesPassaicCountyNj = () => {
               ))}
             </div>
             <p className="font-sans mt-6 text-base leading-relaxed text-neutral-700 sm:text-lg">
-              The appropriate repair method depends on the building's age, construction, materials, exposure, and existing condition.
+              The appropriate repair method depends on the building&apos;s age, construction, materials, exposure, and existing condition.
             </p>
           </div>
 
@@ -168,7 +171,7 @@ const MasonryServicesPassaicCountyNj = () => {
             <div className="bg-white p-6 shadow-sm border-t-4 border-[#403c38]">
               <h3 className="text-font-cormorant mb-3 text-2xl text-neutral-900">Preserving Character</h3>
               <p className="font-sans text-sm leading-relaxed text-neutral-700">
-                This is especially important when work involves visible exterior masonry, architectural details, historic facades, or materials that contribute to a property's character.
+                This is especially important when work involves visible exterior masonry, architectural details, historic facades, or materials that contribute to a property&apos;s character.
               </p>
             </div>
           </div>
@@ -269,7 +272,7 @@ const MasonryServicesPassaicCountyNj = () => {
             Start Your Passaic County Masonry Project
           </h2>
           <p className="font-sans mb-4 text-base leading-relaxed text-neutral-300 sm:text-lg">
-            Professional masonry restoration addresses the source of deterioration while preserving your property's character.
+            Professional masonry restoration addresses the source of deterioration while preserving your property&apos;s character.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-8">
             <Link

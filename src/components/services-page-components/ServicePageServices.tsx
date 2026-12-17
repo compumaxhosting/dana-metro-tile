@@ -1,4 +1,5 @@
 import { servicePageServices } from "../../data/servicePageServices";
+import Image from "next/image";
 import Link from "@/components/TargetBlankLink";
 const ServicePageServices = () => {
   return (
@@ -13,9 +14,12 @@ const ServicePageServices = () => {
             {/* Image */}
             <div>
               <Link href={service.href}>
-                <img
+                <Image
                   src={service.image}
                   alt={service.title}
+                  width={800}
+                  height={600}
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="aspect-[4/3] w-full object-cover transition-opacity hover:opacity-90 cursor-pointer"
                 />
               </Link>

@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const MasonryServicesEssexCountyNj = () => {
   return (
@@ -65,9 +66,11 @@ const MasonryServicesEssexCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/a1.webp"
               alt="Masonry Services for Residential Properties in Essex County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -174,7 +177,7 @@ const MasonryServicesEssexCountyNj = () => {
         <div className="mx-auto max-w-[1320px]">
           <div className="text-center mb-12 md:mb-16">
             <h2 className="text-font-cormorant mb-4 text-3xl leading-tight text-neutral-900 sm:text-4xl">
-              Brick Repair vs. Repointing: What's the Difference?
+              Brick Repair vs. Repointing: What&apos;s the Difference?
             </h2>
             <p className="font-sans mx-auto max-w-3xl text-base leading-relaxed text-neutral-700 sm:text-lg">
               Brick repair and mortar repointing address different problems. Brick repair or replacement is appropriate when individual masonry units are cracked, spalled, severely deteriorated, or otherwise unsuitable for continued use. Repointing involves removing deteriorated mortar from masonry joints and installing compatible new mortar.

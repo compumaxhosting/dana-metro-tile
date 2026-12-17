@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const StoneServicesEssexCountyNj = () => {
   return (
@@ -71,9 +72,11 @@ const StoneServicesEssexCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/f1.webp"
               alt="Exceptional Tile and Stone Selection in Essex County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>

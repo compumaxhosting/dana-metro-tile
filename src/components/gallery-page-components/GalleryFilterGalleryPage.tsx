@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
+import Image from "next/image";
 
 import {
   galleryCategories,
@@ -65,9 +66,12 @@ const GalleryFilterGalleryPage = () => {
                 }
               `}
             >
-              <img
+              <Image
                 src={project.image}
                 alt={project.title}
+                width={800}
+                height={600}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className={`w-full object-cover transition duration-700 group-hover:scale-105
 
                 ${

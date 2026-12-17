@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const StoneServicesMorrisCountyNj = () => {
   return (
@@ -73,9 +74,11 @@ const StoneServicesMorrisCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/f1.webp"
               alt="Custom Tile and Stone Selection in Morris County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -149,7 +152,7 @@ const StoneServicesMorrisCountyNj = () => {
             <div className="bg-theme-cream p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8 border-l-4 border-[#403c38]">
               <h3 className="text-font-cormorant mb-3 text-2xl text-[#403c38]">Fireplaces & Feature Walls</h3>
               <p className="font-sans text-base leading-relaxed text-neutral-700">
-                Give the Architecture a Focal Point. Strong veining can be positioned to emphasize fireplace proportions, or full-height installations can allow a slab's natural movement to remain uninterrupted.
+                Give the Architecture a Focal Point. Strong veining can be positioned to emphasize fireplace proportions, or full-height installations can allow a slab&apos;s natural movement to remain uninterrupted.
               </p>
             </div>
 
@@ -173,7 +176,7 @@ const StoneServicesMorrisCountyNj = () => {
             <div className="bg-theme-cream p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8 border-l-4 border-caramel">
               <h3 className="text-font-cormorant mb-3 text-2xl text-caramel">Craftsmanship Built Around</h3>
               <p className="font-sans text-base leading-relaxed text-neutral-700">
-                Good stonework requires an understanding of how the material should be handled and preserved through fabrication and precise installation, ensuring a respectful approach to the stone's character.
+                Good stonework requires an understanding of how the material should be handled and preserved through fabrication and precise installation, ensuring a respectful approach to the stone&apos;s character.
               </p>
             </div>
           </div>

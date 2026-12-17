@@ -1,4 +1,5 @@
 import Link from "@/components/TargetBlankLink";
+import Image from "next/image";
 
 const StoneServicesBergenCountyNj = () => {
   return (
@@ -71,9 +72,11 @@ const StoneServicesBergenCountyNj = () => {
           
           {/* Image */}
           <div className="order-1 lg:order-2">
-            <img
+            <Image
               src="/images/f1.webp"
               alt="Tile and Stone Installation in Bergen County NJ"
+              width={800}
+              height={600}
               className="aspect-[4/3] w-full object-cover shadow-lg"
             />
           </div>
@@ -87,7 +90,7 @@ const StoneServicesBergenCountyNj = () => {
               Natural stone carries variation that cannot be replicated from one piece to another. A vein may become the focal point of a wall. A change in tone may determine where a slab belongs. The direction of movement may influence the entire layout.
             </p>
             <p className="font-sans mt-4 text-base leading-relaxed text-neutral-700 sm:text-lg">
-              We work with those characteristics rather than trying to make natural material appear uniform. Before installation, we consider how the stone will interact with the room's architecture, lighting, cabinetry, fixtures, flooring, and other finishes.
+              We work with those characteristics rather than trying to make natural material appear uniform. Before installation, we consider how the stone will interact with the room&apos;s architecture, lighting, cabinetry, fixtures, flooring, and other finishes.
             </p>
 
             <div className="mt-8 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
@@ -276,7 +279,7 @@ const StoneServicesBergenCountyNj = () => {
             Start With the Material
           </h2>
           <p className="font-sans mb-4 text-base leading-relaxed text-neutral-300 sm:text-lg">
-            If you're planning a tile or stone project in Bergen County, NJ, begin by exploring the material possibilities. The right slab, tile, pattern, and layout can influence the entire character of a space.
+            If you&apos;re planning a tile or stone project in Bergen County, NJ, begin by exploring the material possibilities. The right slab, tile, pattern, and layout can influence the entire character of a space.
           </p>
           <p className="font-sans mb-10 text-sm text-neutral-400 sm:text-base">
             Metro Group Construction Tiles & Stones NJ can help you move from initial material ideas to a finished installation with greater clarity and intention.
